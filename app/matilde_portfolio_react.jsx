@@ -359,6 +359,20 @@ export default function Portfolio() {
 						>
 							<LinkedInIcon />
 						</a>
+						<a
+							href="/CV%20Matilde%20Oliveira%20Silva.pdf"
+							target="_blank"
+							rel="noreferrer"
+							title="View CV"
+							className="h-11 px-5 rounded-full bg-slate-600 text-[#f4eedf] flex items-center gap-2 text-sm font-medium tracking-wide hover:bg-slate-700 shadow-sm transition-all hover:-translate-y-0.5"
+						>
+							<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+								<path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+								<path d="M14 2v6h6" />
+								<path d="M8 13h8M8 17h5" />
+							</svg>
+							<span>View CV</span>
+						</a>
 					</div>
 
 					<button
@@ -442,7 +456,7 @@ export default function Portfolio() {
 							</div>
 						</div>
 
-						{/* RIGHT — text + CV */}
+						{/* RIGHT — text */}
 						<div className="flex flex-col gap-6">
 							<div className="bg-[#f4eedf] rounded-[28px] p-7 shadow-sm">
 								<h2 className="text-xl font-semibold text-slate-600 mb-4 tracking-tight">
@@ -457,17 +471,6 @@ export default function Portfolio() {
 								</p>
 							</div>
 
-							<a
-								href="/CV Matilde Oliveira Silva.pdf"
-								download="CV Matilde Oliveira Silva.pdf"
-								className="inline-flex items-center gap-3 self-start bg-slate-600 text-[#f4eedf] px-6 py-3 rounded-full text-sm font-medium tracking-wide hover:bg-slate-700 transition-colors shadow-sm"
-							>
-								<span>Download CV</span>
-								<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-									<path d="M12 16l-4-4h3V4h2v8h3l-4 4z" />
-									<path d="M4 18h16" strokeLinecap="round" />
-								</svg>
-							</a>
 						</div>
 					</div>
 				</div>
