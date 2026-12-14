@@ -406,7 +406,7 @@ export default function Portfolio() {
 						About me
 					</h1>
 
-					<div className="grid md:grid-cols-2 gap-8 items-end">
+					<div className="grid md:grid-cols-2 gap-8 items-stretch">
 						{/* LEFT — travel carousel */}
 						<div className="bg-[#f4eedf] rounded-[28px] p-6 shadow-sm flex flex-col gap-4">
 							<p className="text-xs uppercase tracking-[0.18em] text-neutral-400">Travels ✈</p>
@@ -457,8 +457,8 @@ export default function Portfolio() {
 						</div>
 
 						{/* RIGHT — text */}
-						<div className="flex flex-col gap-6">
-							<div className="bg-[#f4eedf] rounded-[28px] p-7 shadow-sm">
+						<div className="flex flex-col">
+							<div className="bg-[#f4eedf] rounded-[28px] p-7 shadow-sm flex-1 flex flex-col justify-center">
 								<h2 className="text-xl font-semibold text-slate-600 mb-4 tracking-tight">
 									What drives me?
 								</h2>
